@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #1b1b1b;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.game-container {
+    background: #2c2c2c;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+}
+
+.prize {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.helps {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.helps button {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.question {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.answers {
+    display: grid;
+    gap: 10px;
+}
+
+.answers button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.answers button.correct {
+    background: #2ecc71;
+    color: white;
+}
+
+.answers button.wrong {
+    background: #e74c3c;
+    color: white;
+}
+
+.answers button.disabled {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.start-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+}
